@@ -1,0 +1,1330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王熙凤的一张一合_红楼人物影像志_经典角色深度视频</title>
+<meta name="description" content="熙影视频官方网站，以「王熙凤的一张一合」为核心，用原创高清影像与专业解读，呈现红楼人物的性格张力与处世智慧，为创作者搭建值得信赖的经典人物内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316171d'/%3E%3Cpath d='M18 44V20h7l7 12 7-12h7v24h-6V30l-8 13-8-13v14z' fill='%23e8b64c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16171d;
+  --ink-2:#22242c;
+  --paper:#f6f2ea;
+  --paper-2:#efe8db;
+  --gold:#c8933b;
+  --gold-2:#e8b64c;
+  --red:#a8322f;
+  --red-2:#c94b45;
+  --text:#25262c;
+  --muted:#6b6a64;
+  --line:rgba(22,23,29,.14);
+  --shadow:0 18px 40px -22px rgba(22,23,29,.55);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  background:var(--paper);
+  color:var(--text);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(var(--maxw),calc(100% - 40px));margin:0 auto}
+.sans{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+
+/* ===== 吸顶头部 ===== */
+.topbar{
+  position:sticky;top:0;z-index:80;
+  background:linear-gradient(90deg,#2a1416,#16171d 55%,#1d1a15);
+  color:#f0e7d6;
+  border-bottom:1px solid rgba(232,182,76,.25);
+}
+.notice{
+  display:flex;align-items:center;gap:14px;
+  padding:7px 0;font-size:12.5px;letter-spacing:.02em;
+  overflow:hidden;
+}
+.notice .tag{
+  flex:none;background:var(--gold-2);color:#22160a;
+  font-weight:700;font-size:11px;padding:2px 8px;border-radius:4px;letter-spacing:.1em;
+}
+.notice-track{display:flex;gap:34px;white-space:nowrap;animation:slide 26s linear infinite}
+.notice-track span{opacity:.86}
+.notice-track b{color:var(--gold-2);font-weight:600}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice-track{animation:none;overflow-x:auto}}
+
+header.site{
+  background:rgba(246,242,234,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{
+  width:42px;height:42px;border-radius:11px;flex:none;
+  background:radial-gradient(circle at 30% 25%,#3a2a1a,#16171d 70%);
+  display:grid;place-items:center;color:var(--gold-2);
+  font-size:19px;font-weight:700;letter-spacing:.05em;
+  box-shadow:inset 0 0 0 1px rgba(232,182,76,.4);
+}
+.brand-txt strong{display:block;font-size:17px;letter-spacing:.12em;line-height:1.2}
+.brand-txt small{display:block;font-size:10.5px;color:var(--muted);letter-spacing:.22em}
+nav.main{margin-left:auto;display:flex;gap:4px;align-items:center}
+nav.main a{
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:14px;padding:8px 12px;border-radius:8px;color:#3a3a3c;position:relative;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:rgba(200,147,59,.14);color:var(--red)}
+.nav-tools{display:flex;gap:8px;align-items:center;flex:none}
+.icon-btn{
+  width:36px;height:36px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;display:grid;place-items:center;color:#3a3a3c;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--gold);color:var(--red);transform:translateY(-1px)}
+.burger{display:none}
+@media(max-width:980px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    padding:8px 20px 16px;gap:2px;display:none;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 8px;border-bottom:1px dashed var(--line)}
+  .nav-row{position:relative}
+  .burger{display:grid}
+}
+.searchbar{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 14px;max-width:250px;flex:1;
+}
+.searchbar input{border:0;outline:0;background:transparent;font-size:13.5px;width:100%;font-family:inherit;color:var(--text)}
+.searchbar button{
+  border:0;background:var(--ink);color:#f4e9d4;border-radius:999px;
+  padding:6px 14px;font-size:12.5px;letter-spacing:.06em;
+}
+.searchbar button:hover{background:var(--red)}
+.search-feedback{
+  position:absolute;right:20px;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:10px 14px;font-size:13px;max-width:320px;display:none;z-index:90;
+}
+.search-feedback.show{display:block}
+@media(max-width:1180px){.searchbar{display:none}}
+
+/* ===== HERO：居中大标题 + 宽幅主视觉 ===== */
+.hero{padding:54px 0 0;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(680px 340px at 80% -10%,rgba(200,147,59,.18),transparent 70%),
+    radial-gradient(520px 300px at 5% 10%,rgba(168,50,47,.10),transparent 70%);
+}
+.hero-inner{position:relative;text-align:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:12px;letter-spacing:.28em;color:var(--red);
+  border:1px solid rgba(168,50,47,.3);padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.6);
+}
+.eyebrow i{width:6px;height:6px;background:var(--red);border-radius:50%;display:block}
+h1{
+  font-size:clamp(32px,5.6vw,60px);line-height:1.16;margin:22px 0 14px;
+  letter-spacing:.04em;font-weight:700;
+}
+h1 em{
+  font-style:normal;color:var(--red);position:relative;display:inline-block;
+}
+h1 em::after{
+  content:"";position:absolute;left:2%;right:2%;bottom:.06em;height:.16em;
+  background:linear-gradient(90deg,rgba(232,182,76,.7),rgba(232,182,76,.15));z-index:-1;
+}
+.hero-lead{
+  max-width:760px;margin:0 auto;font-size:15.5px;color:#4a4a4c;line-height:1.9;
+}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 32px}
+.btn{
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+  padding:12px 24px;font-size:14px;letter-spacing:.06em;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--ink);color:#f6ead2}
+.btn-primary:hover{background:var(--red);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(22,23,29,.28);color:var(--ink);background:rgba(255,255,255,.6)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--red);background:#fff}
+.hero-stage{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(22,23,29,.18);
+}
+.hero-stage img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.hero-stage .stage-caption{
+  position:absolute;left:0;right:0;bottom:0;
+  display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;
+  padding:16px 22px;color:#f6ead2;font-size:13px;letter-spacing:.04em;
+  background:linear-gradient(0deg,rgba(12,12,16,.88),rgba(12,12,16,0));
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.stage-caption b{color:var(--gold-2);font-weight:600}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:-34px;position:relative;z-index:3;
+  width:min(860px,calc(100% - 8px));margin-left:auto;margin-right:auto;
+  box-shadow:var(--shadow);
+}
+.hero-stats div{background:#fff;padding:18px 14px;text-align:center}
+.hero-stats strong{
+  display:block;font-size:clamp(20px,2.6vw,28px);color:var(--red);letter-spacing:.02em;line-height:1.2;
+}
+.hero-stats span{font-size:12px;color:var(--muted);font-family:"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.1em}
+
+/* ===== 通用节 ===== */
+section{padding:64px 0}
+.section-head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.section-head h2{
+  font-size:clamp(23px,3.1vw,32px);margin:0;letter-spacing:.05em;line-height:1.3;
+}
+.section-head h2 span{color:var(--red)}
+.section-head p{margin:0;color:var(--muted);font-size:13.5px;font-family:"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:5px}
+.section-head .rule{flex:1;height:1px;background:var(--line);min-width:40px;margin-bottom:10px}
+
+/* 企业简介 + 关键词解析 */
+.intro-block{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:38px;align-items:start;
+}
+.intro-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;box-shadow:0 12px 30px -26px rgba(0,0,0,.5);
+}
+.intro-card h3{margin:0 0 12px;font-size:20px;letter-spacing:.06em}
+.intro-card p{margin:0 0 14px;font-size:14.6px;color:#3d3d40}
+.intro-card p:last-child{margin-bottom:0}
+.quote-strip{
+  border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(232,182,76,.16),transparent);
+  padding:12px 16px;font-size:14px;color:#5a4a2d;margin-top:16px;border-radius:0 8px 8px 0;
+}
+.analysis h3{font-size:18px;margin:24px 0 8px;letter-spacing:.04em;color:var(--ink-2);display:flex;gap:9px;align-items:baseline}
+.analysis h3:first-child{margin-top:0}
+.analysis h3 b{
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--gold);
+  border:1px solid rgba(200,147,59,.5);border-radius:4px;padding:0 6px;letter-spacing:.05em;font-weight:600;flex:none;
+}
+.analysis p{font-size:14.6px;color:#414146;margin:0 0 10px}
+.analysis .accent{color:var(--red);font-weight:600}
+
+/* ===== 焦点区 5:5 图片块 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.focus-card{
+  border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.focus-card .thumb{position:relative}
+.focus-card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.badge{
+  position:absolute;left:14px;top:14px;background:rgba(22,23,29,.88);color:#f6ead2;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;letter-spacing:.14em;
+  padding:4px 10px;border-radius:5px;border:1px solid rgba(232,182,76,.4);
+}
+.focus-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.focus-body h3{margin:0;font-size:22px;line-height:1.42;letter-spacing:.03em}
+.focus-body p{margin:0;font-size:14.2px;color:#55555a}
+.meta-row{
+  display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--muted);
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);
+}
+.tag{
+  display:inline-block;font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;
+  color:#7a5c22;background:rgba(232,182,76,.18);border:1px solid rgba(200,147,59,.28);
+  border-radius:4px;padding:1px 8px;margin-right:6px;
+}
+.tag.red{color:#8c2b28;background:rgba(168,50,47,.1);border-color:rgba(168,50,47,.24)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;font-size:12.5px;
+  color:#4a4a4d;display:inline-flex;align-items:center;gap:6px;transition:.18s;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.act:hover{border-color:var(--gold);color:var(--red);transform:translateY(-1px)}
+.act.on{background:rgba(168,50,47,.1);border-color:rgba(168,50,47,.35);color:var(--red)}
+.act svg{width:14px;height:14px}
+
+/* 文字推荐列表 */
+.reco-list{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.reco-item{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;padding:17px 20px;
+  border-bottom:1px dashed var(--line);transition:background .2s;
+}
+.reco-item:last-child{border-bottom:0}
+.reco-item:hover{background:rgba(232,182,76,.08)}
+.reco-num{font-size:22px;color:rgba(200,147,59,.7);font-weight:700;line-height:1.3;letter-spacing:.02em}
+.reco-item h4{margin:0 0 4px;font-size:15.6px;line-height:1.55}
+.reco-item p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
+.reco-item .tiny{font-size:11.5px;color:#8a8a84;margin-top:5px;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+
+/* ===== 视频流：三列等高卡片 ===== */
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vcard{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .24s,box-shadow .24s,border-color .24s;
+}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(200,147,59,.5)}
+.vcard .vthumb{position:relative;overflow:hidden}
+.vcard .vthumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.vcard:hover .vthumb img{transform:scale(1.045)}
+.play-dot{
+  position:absolute;inset:auto 12px 12px auto;width:34px;height:34px;border-radius:50%;
+  background:rgba(22,23,29,.8);display:grid;place-items:center;color:#f6ead2;border:1px solid rgba(232,182,76,.5);
+}
+.dur{
+  position:absolute;right:12px;top:12px;background:rgba(12,12,16,.78);color:#f0e7d6;font-size:11px;
+  padding:1px 7px;border-radius:4px;letter-spacing:.06em;
+}
+.vbody{padding:16px 17px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vbody h3{margin:0;font-size:16.2px;line-height:1.5;letter-spacing:.02em}
+.vbody p{margin:0;font-size:13px;color:#616167;line-height:1.7}
+.vfoot{
+  margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);
+  display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+  font-size:11.8px;color:var(--muted);font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.author-mini{display:flex;align-items:center;gap:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;letter-spacing:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+/* 视频文字列表 */
+.vlist{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:22px}
+.vrow{
+  display:grid;grid-template-columns:64px minmax(0,1.6fr) minmax(0,1.4fr) auto;gap:16px;align-items:center;
+  padding:15px 20px;border-bottom:1px dashed var(--line);
+}
+.vrow:last-child{border-bottom:0}
+.vrow .sn{font-size:12px;color:#9a9a92;font-family:"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.1em}
+.vrow h4{margin:0;font-size:15px;line-height:1.5}
+.vrow .vd{font-size:12.5px;color:var(--muted);line-height:1.6}
+.vrow .stat{font-size:11.5px;color:#8a8a84;white-space:nowrap;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+@media(max-width:900px){
+  .vrow{grid-template-columns:minmax(0,1fr);gap:6px}
+  .vrow .sn{display:none}
+}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.topic-feature{
+  background:linear-gradient(160deg,#22242c,#16171d);color:#efe6d4;border-radius:var(--radius);
+  padding:28px;position:relative;overflow:hidden;border:1px solid rgba(232,182,76,.22);
+}
+.topic-feature::after{
+  content:"";position:absolute;right:-60px;bottom:-70px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,182,76,.28),transparent 68%);
+}
+.topic-feature .status{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;letter-spacing:.16em;color:var(--gold-2)}
+.topic-feature h3{font-size:24px;margin:10px 0 10px;letter-spacing:.04em;line-height:1.35}
+.topic-feature p{font-size:14px;color:#c9c2b2;margin:0 0 18px}
+.topic-feature ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;position:relative;z-index:2}
+.topic-feature li{font-size:13.6px;color:#e2dbc9;padding-left:18px;position:relative;line-height:1.65}
+.topic-feature li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border:1px solid var(--gold-2);transform:rotate(45deg)}
+.topic-side{display:flex;flex-direction:column;gap:16px}
+.topic-mini{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:14px;align-items:center;transition:.22s;
+}
+.topic-mini:hover{border-color:rgba(200,147,59,.55);transform:translateX(3px)}
+.topic-mini img{width:78px;aspect-ratio:1/1;object-fit:cover;border-radius:10px}
+.topic-mini h4{margin:0 0 5px;font-size:15.4px;line-height:1.5}
+.topic-mini p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.65}
+.topic-mini .st{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;color:var(--red);letter-spacing:.08em;margin-top:5px;display:block}
+
+/* ===== 作者：双列简介 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;transition:.24s;
+}
+.author-card:hover{border-color:rgba(200,147,59,.55);box-shadow:0 14px 28px -26px rgba(0,0,0,.7)}
+.author-card .avatar{width:56px;height:56px;font-size:20px;border-radius:16px}
+.author-card h3{margin:0 0 3px;font-size:17px;letter-spacing:.03em}
+.field{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.8px;color:var(--red);letter-spacing:.06em}
+.author-card p{margin:8px 0 0;font-size:13.2px;color:#5a5a60;line-height:1.75}
+.author-card .nums{display:flex;gap:14px;font-size:11.8px;color:var(--muted);margin-top:10px;font-family:"PingFang SC","Microsoft YaHei",sans-serif;flex-wrap:wrap}
+.author-card .nums b{color:var(--ink);font-weight:600}
+.author-card button.view{
+  margin-top:12px;border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:12px;padding:4px 13px;color:#4a4a4d;font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.author-card button.view:hover{border-color:var(--gold);color:var(--red)}
+
+/* ===== 评论：双列短评 ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 19px;position:relative;
+}
+.cmt:nth-child(3n+1){background:linear-gradient(180deg,#fff,#fdf9f1)}
+.cmt .who{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.cmt .who .avatar{width:30px;height:30px;font-size:12.5px}
+.cmt .who b{font-size:13.6px;font-weight:600}
+.cmt .who span{font-size:11px;color:#9a9a92;font-family:"PingFang SC","Microsoft YaHei",sans-serif;margin-left:auto}
+.cmt p{margin:0;font-size:13.4px;color:#4a4a50;line-height:1.78}
+.cmt .stars{color:var(--gold);font-size:12.5px;letter-spacing:.14em;margin-top:8px}
+.cmt .quote{font-size:13.8px;color:#3c3c42;border-left:2px solid var(--gold);padding-left:12px;margin:0;font-style:italic}
+.score-summary{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;
+  background:linear-gradient(120deg,#22242c,#16171d);color:#efe6d4;border-radius:var(--radius);
+  padding:24px 26px;margin-bottom:20px;
+}
+.score-summary .big{font-size:46px;line-height:1;color:var(--gold-2);font-weight:700}
+.score-summary .big small{display:block;font-size:11.5px;color:#bdb6a5;letter-spacing:.16em;margin-top:8px;font-weight:400;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.bars{display:flex;flex-direction:column;gap:7px}
+.bar-row{display:grid;grid-template-columns:52px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:11.5px;color:#bdb6a5;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.bar{height:6px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-2));border-radius:99px}
+
+/* ===== 企业动态 / 合作 / FAQ ===== */
+.two-col{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-item{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:16px 20px;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item time{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.8px;color:var(--gold);letter-spacing:.06em;padding-top:3px}
+.news-item h4{margin:0 0 4px;font-size:14.8px;line-height:1.55}
+.news-item p{margin:0;font-size:12.6px;color:var(--muted);line-height:1.7}
+.partner-wall{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+}
+.partner-wall h3{margin:0 0 14px;font-size:16px;letter-spacing:.05em}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner{
+  border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:12.6px;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#4a4a4d;display:flex;align-items:center;gap:8px;
+  transition:.2s;background:#fcfaf6;
+}
+.partner:hover{border-color:var(--gold);color:var(--red)}
+.partner i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:block;flex:none}
+.faq{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:0;overflow:hidden;
+}
+details summary{
+  cursor:pointer;padding:13px 18px;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;
+  letter-spacing:.02em;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--gold);font-size:18px;line-height:1;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details summary:hover{color:var(--red)}
+details .ans{padding:0 18px 15px;font-size:13.2px;color:#59595f;line-height:1.78;border-top:1px dashed var(--line);margin-top:2px;padding-top:11px}
+
+/* ===== 投稿条 ===== */
+.cta-band{
+  background:linear-gradient(120deg,#2a1416,#16171d 60%,#1f1a12);
+  border-radius:20px;padding:34px 36px;color:#f0e7d6;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+  border:1px solid rgba(232,182,76,.28);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;left:-40px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(168,50,47,.5),transparent 70%);
+}
+.cta-band h3{margin:0 0 8px;font-size:23px;letter-spacing:.05em;position:relative}
+.cta-band p{margin:0;font-size:13.6px;color:#c8c0b0;position:relative;line-height:1.8}
+
+/* ===== 页脚 ===== */
+footer{
+  background:#14151a;color:#b6b0a2;padding:52px 0 26px;margin-top:20px;border-top:3px solid var(--gold);
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px}
+.foot-brand .brand-mark{width:46px;height:46px;font-size:20px}
+.foot-brand strong{color:#f2e9d5;font-size:18px;letter-spacing:.14em}
+.foot-brand p{font-size:12.6px;line-height:1.9;margin:14px 0 0;color:#8f8a7e}
+footer h4{color:#f2e9d5;font-size:14px;margin:0 0 12px;letter-spacing:.1em;font-weight:600}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:12.8px}
+footer ul a:hover{color:var(--gold-2)}
+.foot-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.8px;color:#7d786d;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+
+/* 浮动按钮 / 弹窗 / toast */
+#toTop{
+  position:fixed;right:22px;bottom:24px;z-index:70;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(232,182,76,.45);background:rgba(22,23,29,.94);color:#f2e9d5;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--red);transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,12,16,.62);z-index:120;display:none;
+  align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--paper);border-radius:18px;max-width:520px;width:100%;padding:26px 26px 22px;
+  border:1px solid rgba(200,147,59,.4);box-shadow:0 30px 70px -30px #000;position:relative;max-height:82vh;overflow:auto;
+}
+.modal h3{margin:0 0 6px;font-size:20px;letter-spacing:.05em}
+.modal p.sub{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.modal label{display:block;font-size:12.5px;color:#4a4a4d;margin:12px 0 5px;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:13.6px;
+  font-family:inherit;background:#fff;color:var(--text);outline:none;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--gold)}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:0;background:transparent;font-size:22px;color:#8a8a84;line-height:1;
+}
+.modal .close:hover{color:var(--red)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:200;
+  background:rgba(22,23,29,.95);color:#f4ead6;padding:11px 22px;border-radius:999px;font-size:13px;
+  border:1px solid rgba(232,182,76,.45);opacity:0;pointer-events:none;transition:.28s;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 锚点偏移 */
+[id]{scroll-margin-top:118px}
+
+@media(max-width:1000px){
+  .intro-block,.focus-grid,.topic-grid,.two-col{grid-template-columns:minmax(0,1fr)}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid,.comment-grid,.faq{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{width:100%}
+}
+@media(max-width:640px){
+  section{padding:46px 0}
+  .video-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .cta-band{grid-template-columns:minmax(0,1fr);padding:26px 22px}
+  .score-summary{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .hero-stage img{aspect-ratio:16/10}
+  .topic-mini{grid-template-columns:minmax(0,1fr)}
+  .topic-mini img{width:100%;aspect-ratio:16/9}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ S1 公告条 + 页头 ============ -->
+<div class="topbar">
+  <div class="wrap notice">
+    <span class="tag sans">官方发布</span>
+    <div class="notice-track sans">
+      <span><b>新增</b>《一张一合：王熙凤的三十七个眼神》第 3 集上线，弹幕互动区同步开放</span>
+      <span><b>专题</b>「协理宁国府」幕后拆解企划开启报名，限 200 位创作者</span>
+      <span><b>更新</b>创作者投稿通道 v2.0 上线，支持高清素材与分镜脚本一并上传</span>
+      <span><b>新增</b>《一张一合：王熙凤的三十七个眼神》第 3 集上线，弹幕互动区同步开放</span>
+      <span><b>专题</b>「协理宁国府」幕后拆解企划开启报名，限 200 位创作者</span>
+      <span><b>更新</b>创作者投稿通道 v2.0 上线，支持高清素材与分镜脚本一并上传</span>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="熙影视频官网首页">
+      <span class="brand-mark">熙</span>
+      <span class="brand-txt">
+        <strong>熙影视频</strong>
+        <small class="sans">XIYING · 红楼人物影像志</small>
+      </span>
+    </a>
+    <nav class="main" id="mainNav">
+      <a href="#about">品牌介绍</a>
+      <a href="#analysis">关键词解析</a>
+      <a href="#videos">精品内容</a>
+      <a href="#topics">企划专题</a>
+      <a href="#authors">创作者</a>
+      <a href="#voices">用户口碑</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">帮助</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="searchbar">
+        <input id="searchInput" type="search" placeholder="搜索人物、专题、创作者" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div class="search-feedback sans" id="searchFeedback" role="status"></div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ S2 品牌首屏（居中大标题 + 宽幅主视觉） ============ -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <span class="eyebrow sans"><i></i>官方网站 · 原创高清影像</span>
+    <h1 id="heroTitle">王熙凤的一张一合</h1>
+    <p class="hero-lead">
+      一次抬眼，一次收声，她把一座家族的荣辱都收进表情的缝隙里。熙影视频以「王熙凤的一张一合」为主题，
+      用专业的高清影像、逐帧拆解与创作者访谈，带你看懂经典人物在收放之间的分寸感——<strong>收是城府，放是锋芒，一开一合，皆是人间</strong>。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#videos">观看精品内容</a>
+      <a class="btn btn-ghost" href="#topics">进入企划专题</a>
+      <button class="btn btn-ghost" type="button" data-open="submitModal">我要投稿</button>
+    </div>
+
+    <div class="hero-stage">
+      <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1260 540'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23191a20'/%3E%3Cstop offset='.55' stop-color='%232a1c1c'/%3E%3Cstop offset='1' stop-color='%233a2a17'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='.72' cy='.3' r='.5'%3E%3Cstop offset='0' stop-color='%23e8b64c' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23e8b64c' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cpattern id='p' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0 40L40 0' stroke='%23e8b64c' stroke-opacity='.07'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='1260' height='540' fill='url(%23bg)'/%3E%3Crect width='1260' height='540' fill='url(%23p)'/%3E%3Crect width='1260' height='540' fill='url(%23glow)'/%3E%3Cg opacity='.9'%3E%3Ccircle cx='900' cy='230' r='118' fill='none' stroke='%23e8b64c' stroke-opacity='.45' stroke-width='1.4'/%3E%3Ccircle cx='900' cy='230' r='86' fill='none' stroke='%23e8b64c' stroke-opacity='.3' stroke-width='1.2' stroke-dasharray='5 9'/%3E%3Cpath d='M900 118c48 0 86 40 86 90 0 58-40 106-86 128-46-22-86-70-86-128 0-50 38-90 86-90z' fill='%23a8322f' fill-opacity='.24' stroke='%23c94b45' stroke-opacity='.55'/%3E%3Cpath d='M836 208c28-14 100-14 128 0' stroke='%23e8b64c' stroke-opacity='.7' fill='none' stroke-width='2'/%3E%3Cpath d='M836 262c28 14 100 14 128 0' stroke='%23e8b64c' stroke-opacity='.45' fill='none' stroke-width='2'/%3E%3C/g%3E%3Cg stroke='%23e8b64c' stroke-opacity='.5' fill='none' stroke-width='1.4'%3E%3Cpath d='M120 400c90-30 170-30 250 0s160 30 250 0'/%3E%3Cpath d='M120 430c90-30 170-30 250 0s160 30 250 0' stroke-opacity='.28'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.9' font-family='serif'%3E%3Ctext x='112' y='170' font-size='64' letter-spacing='6'%3E一张一合%3C/text%3E%3Ctext x='116' y='222' font-size='20' fill-opacity='.62' letter-spacing='10'%3E收放之间 · 人物的分寸感%3C/text%3E%3C/g%3E%3Cg fill='%23e8b64c' fill-opacity='.85'%3E%3Crect x='112' y='258' width='90' height='2'/%3E%3Crect x='112' y='278' width='46' height='2' fill-opacity='.45'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.28' font-family='monospace'%3E%3Ctext x='1004' y='470' font-size='15' letter-spacing='4'%3EXIYING 4K%3C/text%3E%3C/g%3E%3C/svg%3E" alt="熙影视频王熙凤一张一合主题主视觉，暗金底纹上以圆环与红色剪影构成收放意象" width="1260" height="540">
+      <div class="stage-caption">
+        <span><b>主创团队</b> 熙影人物影像工作室</span>
+        <span><b>画质</b> 4K 高清 · 逐帧可看</span>
+        <span><b>集数</b> 全 12 集 · 已上线 3 集</span>
+        <span><b>关键词</b> 收放 · 城府 · 锋芒</span>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <strong>1,286 万</strong>
+        <span>全站累计播放</span>
+      </div>
+      <div>
+        <strong>37 位</strong>
+        <span>签约创作者与学者</span>
+      </div>
+      <div>
+        <strong>96.4%</strong>
+        <span>精品内容好评率</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 企业简介 + 关键词解析（含 800 字以上解析） ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="intro-block">
+      <div class="intro-card">
+        <h3>关于熙影视频官方网站</h3>
+        <p>
+          熙影视频是一家专注于经典文学与人物影像解读的视频品牌，深耕红楼人物、世情美学与传统生活这一垂直领域十余年。
+          作为国内较早以「人物表情与处世分寸」为切口的原创内容平台，我们坚持以正版授权、高清拍摄与学者审校三道工序打磨每一支影像，
+          让经典人物不只是书页上的名字，而是能被看见、被讨论、被反复观看的生命。
+        </p>
+        <p>
+          企业与创作者在这里共同生长：编辑团队提供分镜与脚本支持，学者顾问把控内容品质，
+          社区则在每一集下面留下千万条真实的观后感。我们相信，值得信赖的内容生态不是靠流量堆出来的，而是一帧一帧、一次又一次的「一张一合」累积起来的。
+        </p>
+        <div class="quote-strip">
+          「一开一合，是呼吸，也是分寸。看懂王熙凤的收与放，就读懂了半部人情世故。」
+          <span class="sans" style="font-size:12px;color:#8a7346">—— 熙影视频品牌手记</span>
+        </div>
+      </div>
+
+      <div class="analysis" id="analysis">
+        <h3><b>其一</b>为什么是「一张一合」：表情背后的生存逻辑</h3>
+        <p>
+          在《红楼梦》的众多人物里，王熙凤是最容易被演成「单一泼辣」的一位。可在原著文本里，她的每一次大笑与每一次收声都配合得极为精密：
+          初见林黛玉时那一句「天下真有这样标致的人物」，先扬声、后落调，笑到一半忽然转出哭腔，情绪在三四句之间完成两次折返。
+          熙影视频把这个现象概括为「一张一合」——开口是社交动作，闭口是权力计算。这个主题的<a href="#videos" style="color:var(--red)">精品内容</a>因此放弃了戏剧化的旁白，改用逐帧放大与呼吸节奏标注，
+          让观众看清她什么时候是真心，什么时候只是把笑意当作一层极薄的漆。
+        </p>
+        <h3><b>其二</b>收放的技术细节：三十七个可被拆解的眼神</h3>
+        <p>
+          我们的编导组从通行本中整理出三十七处与王熙凤相关的神态描写，逐一对应到影像分镜：抬眼的幅度、眼尾的停留、下唇的收束、手掌落桌的轻重。
+          比如「协理宁国府」一段，她第一次发号施令时并不提高音量，而是把语速放慢半拍，让迟到的仆妇自己听出危险；
+          到处置失误者时反而先笑，笑完才沉下脸。这种「先合后张」的次序，比单纯的怒斥更让在场者心惊。
+          这些细节在视频里被做成可暂停、可对照的标注层，也成了社区里最受欢迎的讨论入口。
+        </p>
+        <h3><b>其三</b>从人物到现实：一张一合如何被普通人使用</h3>
+        <p>
+          很多观众在评论区说，看完这组影像之后，重新理解了自己在职场与家庭里的许多时刻：什么时候该把话说完，什么时候该留半句；
+          什么时候的笑是礼节，什么时候的沉默才是态度。熙影视频并不打算把王熙凤塑造成处世教科书，我们更愿意提供一个安全的观察距离——
+          看得清她的锋芒，也看得见锋芒底下的疲惫。这种多元而包容的解读，正是品牌持续运营的底气。
+          配合<a href="#topics" style="color:var(--red)">企划专题</a>与创作者访谈，我们从文学、表演、职场沟通、家庭关系四条线索持续更新，
+          让「一张一合」从一个角色的分析，长成一套被反复使用的生活观察法。
+        </p>
+        <h3><b>其四</b>影像的做法：为什么不用戏剧式煽情</h3>
+        <p>
+          传统人物解说常常依赖配乐推进情绪，熙影视频选择相反的路：把音乐降到近乎留白，把画面交给皮肤与光线。
+          我们与表演指导合作，在同一段台词上录制「外放版」与「内收版」两个版本，剪辑时交替呈现，观众自然能感觉到分寸差异。
+          这种创新手法带来的是更慢、但更牢的理解。高清画质让发丝与衣料纤维都成为信息，专业审校保证每一句解析都能回到原著的落点，
+          最终形成可以被学校、图书馆与内容创作者共同引用的品质素材。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 焦点内容（5:5 大幅图文 + 文字推荐） ============ -->
+<section id="videos">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>焦点<span>内容</span></h2>
+      <div class="rule"></div>
+      <p class="sans">本期主推 · 编辑精选 · 高清可看</p>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="thumb">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2316171d'/%3E%3Cstop offset='.6' stop-color='%23301d1c'/%3E%3Cstop offset='1' stop-color='%23503a1b'/%3E%3C/linearGradient%3E%3CradialGradient id='b' cx='.6' cy='.4' r='.45'%3E%3Cstop offset='0' stop-color='%23e8b64c' stop-opacity='.45'/%3E%3Cstop offset='1' stop-color='%23e8b64c' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Crect width='800' height='450' fill='url(%23b)'/%3E%3Cg fill='none' stroke='%23e8b64c' stroke-opacity='.5'%3E%3Cpath d='M330 330c0-100 40-170 90-200 50 30 90 100 90 200'/%3E%3Ccircle cx='420' cy='190' r='132' stroke-opacity='.18' stroke-dasharray='3 10'/%3E%3C/g%3E%3Cg fill='%23a8322f' fill-opacity='.55'%3E%3Cpath d='M380 300l40-120 40 120-40-26z'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.82' font-family='serif'%3E%3Ctext x='54' y='86' font-size='26' letter-spacing='4'%3E第 3 集%3C/text%3E%3Ctext x='54' y='132' font-size='17' fill-opacity='.55' letter-spacing='3'%3E一个笑的三次折返%3C/text%3E%3C/g%3E%3Cg stroke='%23e8b64c' stroke-opacity='.7'%3E%3Cpath d='M54 156h120'/%3E%3C/g%3E%3C/svg%3E" alt="第3集一个笑的三次折返封面，暗红与金色构成人物侧脸与折线构图" width="800" height="450">
+          <span class="badge">编辑精选 · 4K</span>
+        </div>
+        <div class="focus-body">
+          <h3>一个笑的三次折返：王熙凤初见黛玉的二十四秒</h3>
+          <p>
+            把原著中那句「天下真有这样标致的人物」拆成二十四秒，逐帧标注气息的起落：先扬声迎客，再借夸奖递出亲近，最后用半滴泪把场面收住。
+            表演指导现场给出「外放」与「内收」两个版本，对照播放，你会看见笑意如何被当作一层极薄的漆。
+          </p>
+          <div>
+            <span class="tag">逐帧解析</span><span class="tag red">人物表演</span><span class="tag">高清正版</span>
+          </div>
+          <div class="meta-row sans">
+            <span>作者：沈砚秋</span><span>播放 246.8 万</span><span>点赞 18.2 万</span><span>收藏 9.6 万</span><span>时长 26:14</span>
+          </div>
+          <div class="actions">
+            <button class="act" type="button" data-like="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.6V9h4.6a2 2 0 012 2.4l-1.3 6.4A2 2 0 0117.3 20H7"/></svg><span data-label>点赞</span></button>
+            <button class="act" type="button" data-fav="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9.3A3.9 3.9 0 0112 8a3.9 3.9 0 017 2.7C19 15.6 12 20 12 20z"/></svg><span data-label>收藏</span></button>
+            <button class="act" type="button" data-share="一个笑的三次折返">分享</button>
+            <button class="act" type="button" data-open="commentModal">评论</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="reco-list">
+        <div class="reco-item">
+          <span class="reco-num">01</span>
+          <div>
+            <h4>协理宁国府：第一次发号施令，她为什么先把语速放慢</h4>
+            <p>从迟到仆妇的站位讲起，拆解一段没有高声却令人心惊的管理现场，附三处分寸对照。</p>
+            <div class="tiny">沈砚秋 · 19:42 · 播放 183 万</div>
+          </div>
+        </div>
+        <div class="reco-item">
+          <span class="reco-num">02</span>
+          <div>
+            <h4>收声的三秒：王熙凤与平儿之间那些没有说完的话</h4>
+            <p>主仆关系的分寸感不在台词里，而在停顿里。三处停顿的呼吸曲线首次公开。</p>
+            <div class="tiny">白鹿舍人 · 22:08 · 播放 141 万</div>
+          </div>
+        </div>
+        <div class="reco-item">
+          <span class="reco-num">03</span>
+          <div>
+            <h4>职场里的「一张一合」：五位读者讲自己的收放时刻</h4>
+            <p>从会议桌到家庭餐桌，普通人的分寸练习。社区征集，真实讲述，不做评判。</p>
+            <div class="tiny">听雨楼主人 · 15:30 · 播放 96 万</div>
+          </div>
+        </div>
+        <div class="reco-item">
+          <span class="reco-num">04</span>
+          <div>
+            <h4>幕后：我们怎么把一段台词录成两个版本</h4>
+            <p>分镜手稿、收音设备与剪辑台上的取舍，创作者投稿前的必看攻略。</p>
+            <div class="tiny">熙影制作组 · 11:06 · 播放 72 万</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 视频流：三列等高卡片 -->
+    <div class="video-grid" style="margin-top:34px">
+      <article class="vcard">
+        <div class="vthumb">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='c' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23241a1a'/%3E%3Cstop offset='1' stop-color='%233a2a15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23c)'/%3E%3Cg stroke='%23e8b64c' stroke-opacity='.55' fill='none'%3E%3Cpath d='M110 260V120h180v140'/%3E%3Cpath d='M140 260v-90h120v90' stroke-opacity='.3'/%3E%3Cpath d='M330 260c20-70 60-110 120-130'/%3E%3C/g%3E%3Cg fill='%23c94b45' fill-opacity='.5'%3E%3Ccircle cx='470' cy='120' r='34'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.55' font-family='serif'%3E%3Ctext x='40' y='70' font-size='20' letter-spacing='3'%3E权力的手势%3C/text%3E%3C/g%3E%3C/svg%3E" alt="权力的手势封面，深褐空间中门框与手势线条的极简构图" width="640" height="360">
+          <span class="dur">18:36</span>
+          <span class="play-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></span>
+        </div>
+        <div class="vbody">
+          <h3>权力的手势：一张一合之间的身体语言</h3>
+          <p>手落到桌面的轻重，决定了一句话的分量。我们从七个场景里找出同一双手的不同表达。</p>
+          <div class="actions">
+            <button class="act" type="button" data-like="2"><span data-label>点赞</span></button>
+            <button class="act" type="button" data-fav="2"><span data-label>收藏</span></button>
+          </div>
+          <div class="vfoot">
+            <span class="author-mini"><span class="avatar" style="background:#a8322f">沈</span>沈砚秋</span>
+            <span>播放 132 万 · 点赞 8.7 万</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="vthumb">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='d' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%2316171d'/%3E%3Cstop offset='1' stop-color='%234d3a1c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23d)'/%3E%3Cg stroke='%23e8b64c' stroke-opacity='.42' fill='none'%3E%3Ccircle cx='320' cy='180' r='96'/%3E%3Ccircle cx='320' cy='180' r='64' stroke-dasharray='4 8'/%3E%3Cpath d='M224 180h192M320 84v192' stroke-opacity='.22'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.8' font-family='serif' text-anchor='middle'%3E%3Ctext x='320' y='176' font-size='22' letter-spacing='3'%3E呼吸节拍%3C/text%3E%3Ctext x='320' y='204' font-size='13' fill-opacity='.5' letter-spacing='6'%3E3.4s%3C/text%3E%3C/g%3E%3C/svg%3E" alt="呼吸节拍封面，同心圆与十字线构成的节拍测量图形" width="640" height="360">
+          <span class="dur">14:02</span>
+          <span class="play-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></span>
+        </div>
+        <div class="vbody">
+          <h3>呼吸节拍：三秒停顿如何制造压迫感</h3>
+          <p>把一句台词拆成四段呼吸，标出气口位置，你会明白什么叫「声音之外的分量」。</p>
+          <div class="actions">
+            <button class="act" type="button" data-like="3"><span data-label>点赞</span></button>
+            <button class="act" type="button" data-fav="3"><span data-label>收藏</span></button>
+          </div>
+          <div class="vfoot">
+            <span class="author-mini"><span class="avatar" style="background:#2f5d63">白</span>白鹿舍人</span>
+            <span>播放 108 万 · 点赞 6.4 万</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="vthumb">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='e' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23301f16'/%3E%3Cstop offset='1' stop-color='%2316171d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23e)'/%3E%3Cg fill='%23e8b64c' fill-opacity='.5'%3E%3Crect x='70' y='230' width='30' height='80'/%3E%3Crect x='120' y='190' width='30' height='120'/%3E%3Crect x='170' y='240' width='30' height='70'/%3E%3Crect x='220' y='160' width='30' height='150'/%3E%3C/g%3E%3Cg stroke='%23e8b64c' stroke-opacity='.35' fill='none'%3E%3Cpath d='M300 300c40-120 120-160 260-170'/%3E%3C/g%3E%3Cg fill='%23f0e7d6' fill-opacity='.5' font-family='serif'%3E%3Ctext x='300' y='120' font-size='20' letter-spacing='4'%3E口碑曲线%3C/text%3E%3C/g%3E%3C/svg%3E" alt="口碑曲线封面，金色柱状与上扬曲线构成的数据图形" width="640" height="360">
+          <span class="dur">20:41</span>
+          <span class="play-dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></span>
+        </div>
+        <div class="vbody">
+          <h3>三十七段观后感：观众心里的王熙凤长什么样</h3>
+          <p>社区征集的真实留言被做成数据切片：有人看见锋芒，有人看见疲惫，有人看见自己的母亲。</p>
+          <div class="actions">
+            <button class="act" type="button" data-like="4"><span data-label>点赞</span></button>
+            <button class="act" type="button" data-fav="4"><span data-label>收藏</span></button>
+          </div>
+          <div class="vfoot">
+            <span class="author-mini"><span class="avatar" style="background:#7a5c22">听</span>听雨楼主人</span>
+            <span>播放 89 万 · 点赞 5.1 万</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 视频文字列表 -->
+    <div class="vlist">
+      <div class="vrow">
+        <span class="sn">LIST 01</span>
+        <h4>从台词到分镜：一段「协理宁国府」的十二次改写</h4>
+        <p class="vd sans">编导手记公开，含脚本对照与收音参数，适合创作者参考。</p>
+        <span class="stat">沈砚秋 · 16:20 · 64 万</span>
+      </div>
+      <div class="vrow">
+        <span class="sn">LIST 02</span>
+        <h4>她把笑意收起来的那一秒：表演指导现场拆解</h4>
+        <p class="vd sans">同一段台词的两种演法交替播放，差异肉眼可见。</p>
+        <span class="stat">白鹿舍人 · 12:58 · 58 万</span>
+      </div>
+      <div class="vrow">
+        <span class="sn">LIST 03</span>
+        <h4>在图书馆看红楼：五本常被忽略的注本推荐</h4>
+        <p class="vd sans">学者顾问挑选，附阅读顺序与重点章节标记。</p>
+        <span class="stat">字间斋主人 · 21:15 · 47 万</span>
+      </div>
+      <div class="vrow">
+        <span class="sn">LIST 04</span>
+        <h4>一张一合在城市：四个普通人讲述自己的收放时刻</h4>
+        <p class="vd sans">社区投稿影像合集，真实、温暖、不加评判。</p>
+        <span class="stat">听雨楼主人 · 18:07 · 41 万</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 企划专题 ============ -->
+<section id="topics">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>企划<span>专题</span></h2>
+      <div class="rule"></div>
+      <p class="sans">持续更新 · 官方企划 · 欢迎参与投票</p>
+    </div>
+
+    <div class="topic-grid">
+      <article class="topic-feature">
+        <span class="status sans">正在更新 · 第 3 期</span>
+        <h3>协理宁国府：一个人的管理现场</h3>
+        <p>
+          以王熙凤接管宁国府家务的完整过程为线索，做一次不急不躁的管理复盘。我们用九集影像、三场创作者对谈与一份公开的时间轴，
+          讨论「一张一合」在组织中的具体表现：什么时候立规矩，什么时候给台阶。
+        </p>
+        <ul>
+          <li>第一集 · 接手第一日的三句话</li>
+          <li>第二集 · 迟到的仆妇与放慢的语速</li>
+          <li>第三集 · 奖与罚之间的次序感</li>
+        </ul>
+        <div class="actions" style="margin-top:18px">
+          <button class="act" type="button" data-share="协理宁国府企划">分享专题</button>
+          <button class="act" type="button" data-open="submitModal">报名参与</button>
+        </div>
+      </article>
+
+      <div class="topic-side">
+        <article class="topic-mini">
+          <div>
+            <h4>一张一合·眼神档案</h4>
+            <p>三十七处神态描写的影像对照，可暂停、可标注、可提交自己的理解。</p>
+            <span class="st sans">已收录 21 / 37 · 每周四更新</span>
+          </div>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23241a1a'/%3E%3Cg fill='none' stroke='%23e8b64c' stroke-opacity='.65'%3E%3Cpath d='M40 100c30-38 90-38 120 0-30 38-90 38-120 0z'/%3E%3Ccircle cx='100' cy='100' r='24' stroke-opacity='.5'/%3E%3C/g%3E%3Ccircle cx='100' cy='100' r='9' fill='%23c94b45'/%3E%3C/svg%3E" alt="眼神档案缩略图，金色眼形轮廓与红色瞳孔的极简图形" width="200" height="200">
+        </article>
+        <article class="topic-mini">
+          <div>
+            <h4>普通人的分寸练习</h4>
+            <p>社区众创企划：把「一张一合」放进会议、家庭与朋友聚会，征集真实片段。</p>
+            <span class="st sans">征集中 · 已有 1,046 份投稿</span>
+          </div>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%2316171d'/%3E%3Cg fill='%23e8b64c' fill-opacity='.55'%3E%3Ccircle cx='70' cy='80' r='16'/%3E%3Ccircle cx='130' cy='80' r='16'/%3E%3Crect x='54' y='110' width='32' height='46' rx='8'/%3E%3Crect x='114' y='110' width='32' height='46' rx='8'/%3E%3C/g%3E%3Cg stroke='%23c94b45' stroke-opacity='.6' fill='none'%3E%3Cpath d='M86 132h28'/%3E%3C/g%3E%3C/svg%3E" alt="普通人的分寸练习缩略图，两个人物剪影与一条连接线" width="200" height="200">
+        </article>
+        <article class="topic-mini">
+          <div>
+            <h4>幕后工坊·第 4 期</h4>
+            <p>收音、打光与分镜的实操分享，参与可获官方素材包与审校反馈。</p>
+            <span class="st sans">报名截止 12 月 20 日 · 限 200 人</span>
+          </div>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23301f16'/%3E%3Cg stroke='%23e8b64c' stroke-opacity='.6' fill='none'%3E%3Crect x='44' y='56' width='112' height='88' rx='8'/%3E%3Cpath d='M44 96h112'/%3E%3Ccircle cx='100' cy='118' r='16'/%3E%3C/g%3E%3C/svg%3E" alt="幕后工坊缩略图，胶片画格与镜头镜片的线条图形" width="200" height="200">
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 创作者/作者矩阵（双列简介） ============ -->
+<section id="authors">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>创作者<span>矩阵</span></h2>
+      <div class="rule"></div>
+      <p class="sans">签约创作者与学者顾问 · 共 37 位</p>
+    </div>
+
+    <div class="author-grid">
+      <article class="author-card">
+        <span class="avatar" style="background:#a8322f">沈</span>
+        <div>
+          <h3>沈砚秋</h3>
+          <span class="field sans">人物表演拆解 · 主编导</span>
+          <p>在熙影视频负责人物影像的主线叙事，擅长把台词拆成呼吸与眼神。相信克制比煽情更有说服力，十年间完成两百余支人物短片，仍在为每一个三秒停顿较真。</p>
+          <div class="nums sans"><span>作品 <b>86</b></span><span>粉丝 <b>42.6 万</b></span><span>签约 <b>5 年</b></span></div>
+          <button class="view" type="button" data-open="authorModal" data-author="沈砚秋">查看主页</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <span class="avatar" style="background:#2f5d63">白</span>
+        <div>
+          <h3>白鹿舍人</h3>
+          <span class="field sans">文本细读 · 学者顾问</span>
+          <p>古典文学研究者，长期为影像团队提供原著审校。喜欢从一句话的句读里找线索，主张先读文本再看表演，认为王熙凤最难演的不是狠，而是那点藏起来的疲惫。</p>
+          <div class="nums sans"><span>作品 <b>54</b></span><span>粉丝 <b>28.1 万</b></span><span>签约 <b>4 年</b></span></div>
+          <button class="view" type="button" data-open="authorModal" data-author="白鹿舍人">查看主页</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <span class="avatar" style="background:#7a5c22">听</span>
+        <div>
+          <h3>听雨楼主人</h3>
+          <span class="field sans">社区纪实 · 素人访谈</span>
+          <p>专注普通人的分寸故事，镜头总是温和地停在对方说完之后。她相信真实比精巧更动人，主持「普通人的分寸练习」企划，收集了一千多份来自社区的生活片段。</p>
+          <div class="nums sans"><span>作品 <b>63</b></span><span>粉丝 <b>33.7 万</b></span><span>签约 <b>3 年</b></span></div>
+          <button class="view" type="button" data-open="authorModal" data-author="听雨楼主人">查看主页</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <span class="avatar" style="background:#5b3a6e">字</span>
+        <div>
+          <h3>字间斋主人</h3>
+          <span class="field sans">版本考据 · 阅读推广</span>
+          <p>藏书爱好者与阅读推广人，为熙影视频制作注本推荐与章节导览。他坚持每期节目附一份可下载的阅读清单，希望观众关掉屏幕之后，还能回到书页里坐一会儿。</p>
+          <div class="nums sans"><span>作品 <b>41</b></span><span>粉丝 <b>19.4 万</b></span><span>签约 <b>2 年</b></span></div>
+          <button class="view" type="button" data-open="authorModal" data-author="字间斋主人">查看主页</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 用户评价（评分摘要 + 双列短评） ============ -->
+<section id="voices">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>用户<span>口碑</span></h2>
+      <div class="rule"></div>
+      <p class="sans">来自社区的真实声音 · 内容生态共建</p>
+    </div>
+
+    <div class="score-summary">
+      <div class="big">9.6<small class="sans">综合口碑评分 / 10</small></div>
+      <div class="bars">
+        <div class="bar-row"><span>剧情解读</span><span class="bar"><i style="width:96%"></i></span><span>9.7</span></div>
+        <div class="bar-row"><span>画面质感</span><span class="bar"><i style="width:95%"></i></span><span>9.5</span></div>
+        <div class="bar-row"><span>创作者表达</span><span class="bar"><i style="width:93%"></i></span><span>9.3</span></div>
+        <div class="bar-row"><span>社区氛围</span><span class="bar"><i style="width:97%"></i></span><span>9.8</span></div>
+      </div>
+    </div>
+
+    <div class="comment-grid">
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#a8322f">林</span><b>林间小径</b><span>12 月 1 日</span></div>
+        <p>第一次看到把「收声」讲得这么细的影像。第三集里她把笑收回去的那一秒，我反复看了六遍，忽然明白自己开会时为什么总想再多说一句。</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#2f5d63">周</span><b>周末读红楼</b><span>11 月 29 日</span></div>
+        <p class="quote">「收是城府，放是锋芒」——这句被做成了片头字幕，简单，但站得住。看得出团队是真读了原著的。</p>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#7a5c22">陈</span><b>陈阿三</b><span>11 月 28 日</span></div>
+        <p>画面非常高清，皮肤和衣料的质感都保留下来了，不是那种磨皮磨到失真的处理。作为内容创作者，我把幕后那期当教材反复看。</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#5b3a6e">小</span><b>小满不加班</b><span>11 月 27 日</span></div>
+        <p>希望多讲讲平儿这条线，主仆之间的分寸感很有意思。已经在投稿通道提交了一个选题，希望有机会被选中。</p>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#3d6b4a">木</span><b>木鱼声声</b><span>11 月 25 日</span></div>
+        <p>节奏偏慢，但我喜欢这种慢。看多了三分钟带你看完，反而愿意坐下来听二十分钟的呼吸分析。</p>
+        <div class="stars">★★★★☆</div>
+      </div>
+      <div class="cmt">
+        <div class="who"><span class="avatar" style="background:#8a5b2a">一</span><b>一只老茶壶</b><span>11 月 24 日</span></div>
+        <p>作为语文老师，我把专题里的时间轴打印出来给高一的孩子们看，他们说原来人物分析可以做成这样。感谢官方发布的公开素材。</p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 企业动态 + 合作 + FAQ + 投稿 ============ -->
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>企业<span>动态</span></h2>
+      <div class="rule"></div>
+      <p class="sans">官方发布 · 更新日志 · 合作进展</p>
+    </div>
+
+    <div class="two-col">
+      <div class="news-list">
+        <div class="news-item">
+          <time datetime="2026-12-01">2026.12.01</time>
+          <div>
+            <h4>《一张一合》第三集上线，弹幕互动区同步开放</h4>
+            <p>本集新增逐帧标注层，支持观众在关键时刻留言，所有留言将汇入眼神档案的社区对照库。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-26">2026.11.26</time>
+          <div>
+            <h4>创作者投稿通道 v2.0 正式发布</h4>
+            <p>支持高清素材、分镜脚本与音频文件一并上传，审校周期从 14 天缩短至 7 个工作日。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <div>
+            <h4>熙影视频与三所高校文学院达成内容共建</h4>
+            <p>双方将围绕经典人物影像解读联合开发公开课，首批课程预计于明年春季上线。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-09">2026.11.09</time>
+          <div>
+            <h4>「普通人的分寸练习」征集突破一千份投稿</h4>
+            <p>社区企划持续运营中，入选片段将进入年度合辑，并获得官方素材包与创作支持。</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="partner-wall">
+          <h3>合作品牌与伙伴</h3>
+          <div class="partners">
+            <span class="partner sans"><i></i>青简出版社</span>
+            <span class="partner sans"><i></i>知白图书馆联盟</span>
+            <span class="partner sans"><i></i>拾光影像器材</span>
+            <span class="partner sans"><i></i>回声录音棚</span>
+            <span class="partner sans"><i></i>南窗戏剧社</span>
+            <span class="partner sans"><i></i>慢读书会</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq" id="faq">
+      <details>
+        <summary>《一张一合》系列一共多少集，如何更新？</summary>
+        <div class="ans">全系列共 12 集，目前上线 3 集，此后每周四更新一集；眼神档案与幕后工坊为并行企划，更新节奏见公告条。</div>
+      </details>
+      <details>
+        <summary>观看精品内容需要付费吗？</summary>
+        <div class="ans">主系列正片与专题内容全部免费开放，高清版本对注册用户开放下载；部分幕后素材包与工坊课程为限名额项目。</div>
+      </details>
+      <details>
+        <summary>我可以投稿自己的解读视频吗？</summary>
+        <div class="ans">可以。点击页面中的「我要投稿」，填写选题与联系方式，通过初筛后我们会提供素材规范与审校反馈，入选作品将在官方渠道发布。</div>
+      </details>
+      <details>
+        <summary>内容中的文本引用是否经过授权？</summary>
+        <div class="ans">所有引用均来自公有领域版本，并由学者顾问逐条核校；涉及现代研究成果的部分均已取得授权或注明出处。</div>
+      </details>
+      <details>
+        <summary>创作者如何加入签约矩阵？</summary>
+        <div class="ans">我们每年开放两次签约申请，侧重文本细读、纪实访谈与影像技术三个方向，评审看重内容的真实感与持续运营能力。</div>
+      </details>
+      <details>
+        <summary>可以把视频用于课堂教学吗？</summary>
+        <div class="ans">欢迎非商业教学使用，建议保留片尾信息并注明来源；如需下载高清版本或公开课素材，可通过联系邮箱申请。</div>
+      </details>
+    </div>
+
+    <div class="cta-band" style="margin-top:34px">
+      <div>
+        <h3>把你的一次「一张一合」讲给我们听</h3>
+        <p>无论是人物解读、幕后手记还是生活片段，熙影视频都欢迎你来投稿。官方提供分镜建议与审校支持，让好内容被更多人看见。</p>
+      </div>
+      <div class="actions" style="margin:0">
+        <button class="act" type="button" data-open="submitModal" style="background:#e8b64c;color:#22160a;border-color:#e8b64c">立即投稿</button>
+        <button class="act" type="button" data-open="contactModal" style="background:transparent;color:#f0e7d6;border-color:rgba(232,182,76,.5)">联系我们</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ S8 页脚 ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div style="display:flex;align-items:center;gap:11px">
+          <span class="brand-mark">熙</span>
+          <strong>熙影视频</strong>
+        </div>
+        <p>
+          熙影视频官方网站 · 专注经典人物与世情美学的原创影像平台。<br>
+          我们以专业审校、高清拍摄与持续运营，陪伴每一位创作者与观众，
+          在真实的细节里看见人的力量。
+        </p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">企划专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与支持</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>投稿与合作：hello@xiying.example</li>
+          <li>内容审校：review@xiying.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li><button class="act" type="button" data-open="submitModal" style="margin-top:6px">在线投稿</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 熙影视频 · 官方网站 版权所有 · 持续运营中</span>
+      <span>内容均为原创或已获授权 · 备案号 京ICP备2026000000号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-label="信息弹窗">
+  <div class="modal" id="modalBox">
+    <button class="close" type="button" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=980){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var input=document.getElementById('searchInput');
+  var btn=document.getElementById('searchBtn');
+  var fb=document.getElementById('searchFeedback');
+  var pool=[
+    '余韵·收声的三秒','眼神档案 第 3 期','协理宁国府企划','白鹿舍人 文本细读',
+    '普通人的分寸练习','幕后工坊 第 4 期','沈砚秋 主编导','字间斋主人 注本推荐',
+    '一张一合 特别篇','用户口碑 综合评分'
+  ];
+  function doSearch(){
+    var q=(input.value||'').trim();
+    if(!q){
+      fb.textContent='请输入人物、专题或创作者名称再搜索。';
+      fb.classList.add('show');
+      return;
+    }
+    var hits=pool.filter(function(t){return t.indexOf(q)>-1;});
+    if(hits.length){
+      fb.innerHTML='找到 '+hits.length+' 条相关：<strong>'+hits.slice(0,3).join(' · ')+'</strong>';
+    }else{
+      fb.innerHTML='未找到「'+q.replace(/[<>&]/g,'')+'」，试试「眼神档案」或「协理宁国府」。';
+    }
+    fb.classList.add('show');
+  }
+  btn.addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  document.addEventListener('click',function(e){
+    if(!fb.contains(e.target)&&e.target!==input&&e.target!==btn) fb.classList.remove('show');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(b){
+    var base={1:182000,2:87000,3:64000,4:51000}[b.dataset.like]||0;
+    var liked=false;
+    b.addEventListener('click',function(){
+      liked=!liked;
+      b.classList.toggle('on',liked);
+      var lbl=b.querySelector('[data-label]');
+      if(lbl) lbl.textContent=liked?'已赞':'点赞';
+      showToast(liked?'感谢点赞，已记录到你的内容足迹':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(b){
+    var fav=false;
+    b.addEventListener('click',function(){
+      fav=!fav;
+      b.classList.toggle('on',fav);
+      var lbl=b.querySelector('[data-label]');
+      if(lbl) lbl.textContent=fav?'已收藏':'收藏';
+      showToast(fav?'已收藏到「我的片单」':'已从片单移除');
+    });
+  });
+
+  /* ---------- 分享（Clipboard + Toast） ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var name=b.dataset.share||'熙影视频';
+      var text='推荐观看熙影视频《'+name+'》';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('分享文案已复制，可粘贴到微信 / 微博');
+        }).catch(function(){showToast('分享：'+text);});
+      }else{
+        showToast('分享：'+text);
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask=document.getElementById('modalMask');
+  var box=document.getElementById('modalContent');
+  var closeBtn=document.getElementById('modalClose');
+
+  var templates={
+    submitModal:
+      '<h3>我要投稿</h3><p class="sub sans">填写后 7 个工作日内给予回复，官方提供分镜建议与审校支持。</p>'+
+      '<label for="sName">称呼</label><input id="sName" type="text" placeholder="你的昵称">'+
+      '<label for="sTopic">选题方向</label><input id="sTopic" type="text" placeholder="如：平儿的收与放 / 我的分寸时刻">'+
+      '<label for="sCont">联系方式</label><input id="sCont" type="text" placeholder="邮箱或常用社交账号">'+
+      '<label for="sDesc">内容简介</label><textarea id="sDesc" rows="3" placeholder="简单描述你的想法，80 字以内即可"></textarea>'+
+      '<div class="actions" style="margin-top:16px"><button class="act on" type="button" id="submitSend">提交投稿</button></div>',
+    contactModal:
+      '<h3>联系我们</h3><p class="sub sans">熙影视频官方网站 · 商务与内容合作</p>'+
+      '<p style="font-size:13.6px;line-height:1.9;color:#4a4a50">'+
+      '投稿与合作：hello@xiying.example<br>'+
+      '内容审校：review@xiying.example<br>'+
+      '工作时间：周一至周五 10:00–19:00<br>'+
+      '合作方向：内容共建、公开课、素材授权、创作者签约。</p>',
+    commentModal:
+      '<h3>参与评论</h3><p class="sub sans">你的观察会进入社区对照库，与更多观众一起读懂一张一合。</p>'+
+      '<label for="cText">写下你的看法</label><textarea id="cText" rows="3" placeholder="说说你看到的那一秒"></textarea>'+
+      '<div class="actions" style="margin-top:16px"><button class="act on" type="button" id="commentSend">发表</button></div>'
+  };
+
+  function openModal(key){
+    if(key==='authorModal') return;
+    box.innerHTML=templates[key]||'';
+    mask.classList.add('show');
+    var send=box.querySelector('#submitSend, #commentSend');
+    if(send){
+      send.addEventListener('click',function(){
+        var t=box.querySelector('textarea');
+        if(t&&!t.value.trim()){
+          showToast('请先填写内容再提交');
+          return;
+        }
+        closeModal();
+        showToast('已提交，感谢你为内容生态添一份力');
+      });
+    }
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click',function(){openModal(b.dataset.open);});
+  });
+  closeBtn.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask) closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') closeModal();});
+
+  /* 作者信息弹窗 */
+  var authorBio={
+    '沈砚秋':{f:'人物表演拆解 · 主编导',n:'86 部作品 · 42.6 万粉丝',d:'在熙影视频负责人物影像的主线叙事，擅长把台词拆成呼吸与眼神。十年完成两百余支人物短片，仍为每一个三秒停顿较真。'},
+    '白鹿舍人':{f:'文本细读 · 学者顾问',n:'54 部作品 · 28.1 万粉丝',d:'古典文学研究者，长期为影像团队提供原著审校。主张先读文本再看表演，认为王熙凤最难演的不是狠，而是那点藏起来的疲惫。'},
+    '听雨楼主人':{f:'社区纪实 · 素人访谈',n:'63 部作品 · 33.7 万粉丝',d:'专注普通人的分寸故事，镜头总是温和地停在对方说完之后。相信真实比精巧更动人，主持「普通人的分寸练习」企划。'},
+    '字间斋主人':{f:'版本考据 · 阅读推广',n:'41 部作品 · 19.4 万粉丝',d:'藏书爱好者与阅读推广人，制作注本推荐与章节导览。坚持每期附一份可下载的阅读清单，让观众关掉屏幕后仍能回到书页。'}
+  };
+  document.querySelectorAll('[data-author]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      var a=authorBio[b.dataset.author];
+      if(!a) return;
+      box.innerHTML='<h3>'+b.dataset.author+'</h3><p class="sub sans">'+a.f+'</p>'+
+        '<p style="font-size:13.8px;line-height:1.9;color:#4a4a50">'+a.d+'</p>'+
+        '<p class="sans" style="font-size:12.6px;color:#7a7a74;margin-top:12px">'+a.n+'</p>';
+      mask.classList.add('show');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520) top.classList.add('show');
+    else top.classList.remove('show');
+  },{passive:true});
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+})();
+</script>
+</body>
+  </html>
